@@ -1,0 +1,25 @@
+{
+    "module": "Brain Tumor Segmentation",
+    "architecture": "U-Net",
+    "encoder": "ResNet34",
+    "input_channels": 3,
+    "output_channels": 1,
+    "image_size": 256,
+    "threshold": 0.5,
+    "normalization_mean": [
+        0.485,
+        0.456,
+        0.406
+    ],
+    "normalization_std": [
+        0.229,
+        0.224,
+        0.225
+    ],
+    "best_epoch": 13,
+    "validation_dice": 0.8927,
+    "test_overall_dice": 0.8925,
+    "test_tumor_positive_dice": 0.6923,
+    "test_precision": 0.8919,
+    "test_recall": 0.6979
+}

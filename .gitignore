@@ -1,0 +1,48 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+
+# Django generated files
+db.sqlite3
+media/
+staticfiles/
+
+# Node / React
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Editor
+.vscode/
+.idea/
+
+# ML datasets and generated files
+ml_training/**/dataset/
+ml_training/**/datasets/
+ml_training/**/runs/
+ml_training/**/outputs/
+
+# Large model weights
+*.pt
+*.pth
+*.onnx
+
+# Videos and logs
+*.mp4
+*.avi
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated ML outputs
+**/outputs/
+
+# Keep the frontend background video
+!frontend/public/medivision-login-bg.mp4
